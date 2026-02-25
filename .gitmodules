@@ -1,0 +1,62 @@
+[submodule "api/src/@blueprints"]
+	path = api/src/@blueprints
+	url = https://github.com/Standard-Backend/blueprints.git
+
+[submodule "web/src/@ui"]
+	path = web/src/@ui
+	url = https://github.com/Standard-Backend/ui.git
+
+[submodule "web/src/@web-core"]
+	path = web/src/@web-core
+	url = https://github.com/Standard-Backend/web-core.git
+
+[submodule "api/src/@orms"]
+	path = api/src/@orms
+	url = https://github.com/Standard-Backend/orms.git
+
+[submodule "api/src/@providers"]
+	path = api/src/@providers
+	url = https://github.com/Standard-Backend/providers.git
+
+[submodule "api/src/@middlewares"]
+	path = api/src/@middlewares
+	url = https://github.com/Standard-Backend/middlewares.git
+
+[submodule "api/src/@helpers"]
+	path = api/src/@helpers
+	url = https://github.com/Standard-Backend/helpers.git
+
+[submodule "api/src/@services"]
+	path = api/src/@services
+	url = https://github.com/Standard-Backend/services.git
+    
+[submodule "api/@globals"]
+	path = api/@globals
+	url = https://github.com/Standard-Backend/globals.git
+[submodule "web/api/src/@blueprints"]
+	path = web/api/src/@blueprints
+	url = https://github.com/Standard-Backend/blueprints.git
+[submodule "web/web/src/@ui"]
+	path = web/web/src/@ui
+	url = https://github.com/Standard-Backend/ui.git
+[submodule "web/web/src/@web-core"]
+	path = web/web/src/@web-core
+	url = https://github.com/Standard-Backend/web-core.git
+[submodule "web/api/src/@orms"]
+	path = web/api/src/@orms
+	url = https://github.com/Standard-Backend/orms.git
+[submodule "web/api/src/@providers"]
+	path = web/api/src/@providers
+	url = https://github.com/Standard-Backend/providers.git
+[submodule "web/api/src/@middlewares"]
+	path = web/api/src/@middlewares
+	url = https://github.com/Standard-Backend/middlewares.git
+[submodule "web/api/src/@helpers"]
+	path = web/api/src/@helpers
+	url = https://github.com/Standard-Backend/helpers.git
+[submodule "web/api/src/@services"]
+	path = web/api/src/@services
+	url = https://github.com/Standard-Backend/services.git
+[submodule "web/api/@globals"]
+	path = web/api/@globals
+	url = https://github.com/Standard-Backend/globals.git
